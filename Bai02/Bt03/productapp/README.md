@@ -1,11 +1,44 @@
-# Sample Snack app
+# BÀI 2: XÂY DỰNG GIAO DIỆN ỨNG DỤNG VỚI REACT NATIVE
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+**Họ và tên:** Nguyễn Thành Danh
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+**Tên ứng dụng:** ProductApp
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+**Chủ đề:** Ứng dụng bán đồ uống MILK TEA HOUSE
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+## 1. Link ứng dụng Expo
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+Link Expo Snack: [(Dán link ứng dụng của bạn vào đây)](https://snack.expo.dev/@ntdanh/productapp)
+
+## 2. Mô tả ứng dụng
+
+Ứng dụng MILK TEA HOUSE được xây dựng bằng React Native, dùng để giới thiệu và hiển thị danh sách các sản phẩm đồ uống.
+
+Ứng dụng có 6 sản phẩm, mỗi sản phẩm gồm:
+- Tên sản phẩm.
+- Hình ảnh.
+- Giá bán.
+- Mô tả.
+
+## 3. Các component
+
+### ProductCard
+- Nhận dữ liệu sản phẩm thông qua props.
+- Hiển thị hình ảnh, tên, giá và mô tả sản phẩm.
+
+### App
+- Hiển thị giao diện chính của ứng dụng.
+- Sử dụng FlatList để hiển thị danh sách sản phẩm.
+
+## 4. Công nghệ sử dụng
+- React Native.
+- Expo Snack.
+- JavaScript.
+
+## 5. Hình ảnh minh họa
+
+Các hình ảnh giao diện và mã nguồn được lưu trong thư mục images.
+
+## 6. Kết luận
+
+Đã hoàn thành ứng dụng ProductApp với component ProductCard nhận dữ liệu qua props và FlatList hiển thị danh sách 6 sản phẩm đồ uống.
