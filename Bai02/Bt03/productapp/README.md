@@ -38,6 +38,13 @@ Link Expo Snack: [(Dán link ứng dụng của bạn vào đây)](https://snack
 ## 5. Hình ảnh minh họa
 
 Các hình ảnh giao diện và mã nguồn được lưu trong thư mục images.
+<img width="339" height="655" alt="image" src="https://github.com/user-attachments/assets/4439e688-4514-4ebb-9de4-45178380a60c" />
+<img width="367" height="471" alt="image" src="https://github.com/user-attachments/assets/516ecbbf-ff0b-4702-8b63-cdc56523427a" />
+<img width="670" height="661" alt="image" src="https://github.com/user-attachments/assets/7e71a7fa-070c-4b77-950c-88943fa1e818" />
+<img width="528" height="654" alt="image" src="https://github.com/user-attachments/assets/c01fb406-c325-41ab-a44c-1462c1d43e1f" />
+
+
+
 
 ## 6. Kết luận
 
