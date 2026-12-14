@@ -38,24 +38,25 @@ AllertApp/
 
 Link Expo Snack:
 
-DAN LINK EXPO ALLERTAPP VAO DAY
+[DAN LINK EXPO ALLERTAPP VAO DAY](https://snack.expo.dev/@ntdanh/allertapp)
 
 ## 6. Hinh anh minh hoa
 
 ### Giao dien chinh
-![Giao dien chinh](screenshots/home.png)
+![Giao dien chinh]<img width="317" height="646" alt="image" src="https://github.com/user-attachments/assets/726a680a-53c8-46fa-a462-5da5a59fb1b2" />
+
 
 ### Thong bao luu thanh cong
-![Thong bao luu](screenshots/save.png)
+![Thong bao luu]<img width="302" height="151" alt="image" src="https://github.com/user-attachments/assets/b58e4bda-6abb-4b0e-9d97-033673ef992c" />
+
 
 ### Hop thoai xac nhan xoa
-![Xac nhan xoa](screenshots/delete.png)
+![Xac nhan xoa]<img width="272" height="188" alt="image" src="https://github.com/user-attachments/assets/2b4ee97b-7c6d-4476-bbe6-2e2893d8e161" />
+
 
 ### Hop thoai xac nhan thoat
-![Xac nhan thoat](screenshots/exit.png)
+![Xac nhan thoat]<img width="294" height="210" alt="image" src="https://github.com/user-attachments/assets/7e9cd0e9-bca5-414c-93ad-11732b788a86" />
 
-### Ket qua thao tac
-![Ket qua](screenshots/result.png)
 
 ## 7. Cac API su dung
 
