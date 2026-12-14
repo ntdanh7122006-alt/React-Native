@@ -53,29 +53,31 @@ ShoppingApp/
 
 Link Expo Snack:
 
-[DAN LINK EXPO SHOPPINGAPP VAO DAY](https://snack.expo.dev/)
-
+[DAN LINK EXPO SHOPPINGAPP VAO DAY][(https://snack.expo.dev/)
+](https://snack.expo.dev/@ntdanh/shoppingapp)
 ## 6. Hinh anh minh hoa
 
 ### Giao dien danh sach san pham
 
-![Danh sach san pham](screenshots/home.png)
+![Danh sach san pham]<img width="608" height="655" alt="image" src="https://github.com/user-attachments/assets/ff8ad4ec-b457-4fb6-838d-e988a80ab54c" />
+
 
 ### Giao dien chi tiet san pham
 
-![Chi tiet san pham](screenshots/detail.png)
+![Chi tiet san pham]<img width="598" height="605" alt="image" src="https://github.com/user-attachments/assets/16ad132c-770c-4bae-a39e-f06a15d48407" />
 
 ### Giao dien gio hang
 
-![Gio hang](screenshots/cart.png)
+![Gio hang]<img width="593" height="656" alt="image" src="https://github.com/user-attachments/assets/e57a9483-1911-4c39-8f95-ce1fba662284" />
 
 ### Giao dien thanh toan
 
-![Thanh toan](screenshots/checkout.png)
+![Thanh toan]<img width="607" height="547" alt="image" src="https://github.com/user-attachments/assets/0eabda90-1976-49b8-bd30-497f9d8b7068" />
+
 
 ### Thong bao dat hang thanh cong
 
-![Dat hang thanh cong](screenshots/success.png)
+![Dat hang thanh cong]<img width="609" height="515" alt="image" src="https://github.com/user-attachments/assets/a79e212f-41a2-43ac-9634-dafff8b79c9a" />
 
 ## 7. Quan ly trang thai Redux
 
