@@ -49,18 +49,16 @@ Hiển thị hình ảnh, tên dịch vụ, giá tiền, thời lượng và th�
 
 Cho phép người dùng nhập họ tên, chọn ngày và khung giờ mong muốn trước khi xác nhận đặt lịch.
 
-<img width="421" height="522" alt="image" src="https://github.com/user-attachments/assets/7c93f822-624d-4697-9912-860cb295f53b" />
 
-
-![BookingScreen](evidence/BookingScreen.png)
+<img width="420" height="608" alt="image" src="https://github.com/user-attachments/assets/ba299569-be3c-4d1c-9478-0a844ee7a5dc" />
 
 ### 3.4. ConfirmationScreen – Xác nhận lịch hẹn
 
 Hiển thị thông tin dịch vụ, tên khách hàng, ngày giờ và giá tiền sau khi xác nhận đặt lịch thành công.
 
 **Hình ảnh minh họa:**
+<img width="421" height="522" alt="image" src="https://github.com/user-attachments/assets/7c93f822-624d-4697-9912-860cb295f53b" />
 
-![ConfirmationScreen](evidence/ConfirmationScreen.png)
 
 ## 4. Công nghệ sử dụng
 
