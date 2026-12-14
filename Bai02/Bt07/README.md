@@ -49,7 +49,8 @@ Hiển thị hình ảnh, tên dịch vụ, giá tiền, thời lượng và th�
 
 Cho phép người dùng nhập họ tên, chọn ngày và khung giờ mong muốn trước khi xác nhận đặt lịch.
 
-**Hình ảnh minh họa:**
+<img width="421" height="522" alt="image" src="https://github.com/user-attachments/assets/7c93f822-624d-4697-9912-860cb295f53b" />
+
 
 ![BookingScreen](evidence/BookingScreen.png)
 
