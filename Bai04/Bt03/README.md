@@ -35,7 +35,7 @@ Bt03
 - Sửa thông tin lớp học.
 - Xóa lớp học.
 
-[CHÈN ẢNH GIAO DIỆN QUẢN LÝ LỚP HỌC]
+<img width="538" height="668" alt="image" src="https://github.com/user-attachments/assets/9a5425b1-0e4d-4d18-89b4-c2459718a81c" />
 
 ### 4.2. Quản lý sinh viên
 
@@ -44,34 +44,39 @@ Bt03
 - Sửa thông tin sinh viên.
 - Xóa sinh viên.
 
-[CHÈN ẢNH GIAO DIỆN DANH SÁCH SINH VIÊN]
+<img width="555" height="627" alt="image" src="https://github.com/user-attachments/assets/c76e5e2a-a6dd-41de-a6ff-d49978b11b33" />
+
 
 ### 4.3. Tìm kiếm sinh viên
 
 - Tìm kiếm theo mã sinh viên.
 - Tìm kiếm theo họ tên.
 
-[CHÈN ẢNH CHỨC NĂNG TÌM KIẾM]
+<img width="546" height="666" alt="image" src="https://github.com/user-attachments/assets/02358e6b-0a52-48ff-8dce-30db518b7445" />
+
 
 ### 4.4. Lọc sinh viên theo lớp
 
 - Lọc danh sách sinh viên theo lớp học được chọn.
 
-[CHÈN ẢNH CHỨC NĂNG LỌC]
+<img width="518" height="593" alt="image" src="https://github.com/user-attachments/assets/8416e0ea-bad4-40f1-bb9f-c58cd1806b35" />
+
 
 ### 4.5. Sắp xếp sinh viên
 
 - Sắp xếp theo họ tên.
 - Sắp xếp theo điểm.
 
-[CHÈN ẢNH CHỨC NĂNG SẮP XẾP]
+<img width="520" height="603" alt="image" src="https://github.com/user-attachments/assets/6f85965c-3bf9-47d0-b595-be39d1777f65" />
+
 
 ### 4.6. Thống kê theo lớp
 
 - Thống kê số lượng sinh viên của từng lớp.
 - Tính điểm trung bình của từng lớp.
 
-[CHÈN ẢNH CHỨC NĂNG THỐNG KÊ]
+<img width="542" height="325" alt="image" src="https://github.com/user-attachments/assets/b28c9f23-1ee0-4a55-a6e6-8aa0a8a17ef0" />
+
 
 ## 5. Cơ sở dữ liệu
 
